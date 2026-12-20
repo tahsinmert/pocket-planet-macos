@@ -25,7 +25,7 @@ jobs:
         run: npm install
 
       - name: Build Pocket-Planet.dmg (Universal Apple Silicon + Intel)
-        run: npx electron-builder --mac dmg --universal
+        run: npx electron-builder --mac dmg --universal --publish never
 
       - name: Upload DMG artifact
         uses: actions/upload-artifact@v4
